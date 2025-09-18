@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guestbook</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f8f9fa;
+        }
+        nav {
+            background: #007bff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('sign') }}">Sign</a>
+        <a href="{{ url_for('guestbook') }}">Guestbook</a>
+        <a href="{{ url_for('clear') }}">Clear</a>
+    </nav>
+
+    <hr>
+
+    <!-- Page Content -->
+    {% block content %}{% endblock %}
+</body>
+</html>
